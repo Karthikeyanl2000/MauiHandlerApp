@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiHandlerApp.GreetingPage"
+             Title="Greeting Page">
+    <VerticalStackLayout Spacing="25" Padding="30">
+        <Label Text="Enter your name:"/>
+        <Entry Text="{Binding Name}" Placeholder="Name"/>
+        <Button Text="Greet Me" Command="{Binding GenerateGreetingCommand}"/>
+        <Label Text="{Binding Greeting}" FontAttributes="Bold"/>
+    </VerticalStackLayout>
+</ContentPage>

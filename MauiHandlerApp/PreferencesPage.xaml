@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiHandlerApp.PreferencesPage"
+             Title="Preferences Page">
+    <VerticalStackLayout Spacing="25" Padding="30">
+        <Label Text="Stored Greeting:" FontAttributes="Bold"/>
+        <Label Text="{Binding Greeting}"/>
+        <Label Text="Stored DateTime:" FontAttributes="Bold"/>
+        <Label Text="{Binding DateTime}"/>
+        <Button Text="Reload" Command="{Binding LoadPreferencesCommand}"/>
+    </VerticalStackLayout>
+</ContentPage>

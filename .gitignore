@@ -1,0 +1,55 @@
+# .gitignore for .NET MAUI and Visual Studio
+# Build results
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# VS Code
+.vscode/
+
+# Mac build files
+*.DS_Store
+
+# Android build files
+*.apk
+*.ap_*
+
+# iOS build files
+*.ipa
+
+# MAUI HotReload
+*.hotreload*
+
+# Visual Studio for Mac
+.vs/
+
+# Logs
+*.log
+
+# Others
+*.vspscc
+*.vssscc
+*.pdb
+*.cache
+*.dbmdl
+*.bak
+*.swp
+*.tmp
+
+# Rider
+.idea/
+*.sln.iml
+
+# Test results
+TestResults/
+
+# Maui generated files
+**/Resources/Raw/HotReloadAgent.dll
+
+# Local environment
+.env
